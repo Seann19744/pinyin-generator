@@ -1,10 +1,17 @@
-document.getElementById('submit').addEventListener('Click', function() {
+ document.getElementById('submit').addEventListener('click', function() {
 
-    // Get chinese chracters from 1st text area
-    const inputchineseCharacter = document.getElementById('input-chinese-characters');
+     // Get chinese chracters from 1st text area
+    const inputText = document.getElementById('inputText');
+
+    // Output of input chinese chracters with pinyin added 
+    const outputText = document.getElementById('outputText');
 
     // Set output of 2nd textarea to 1st textarea
-    document.getElementById('output-chinese-chracter') = inputchineseCharacter;
+    outputText.value = inputText.value;
 
-    console.log("Processed Input:" + inputchineseCharacter);
+    // Message at console log to confirm that input/output works
+    console.log("Processed Input:" + outputText);
+
+    // Prevent page from refreshing after clicking submit so that output will be visible the whole time and not quickly disappearing
+    event.preventDefault();
 });

@@ -11,3 +11,6 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 - Learned that the modern way to link JS files is to put into html head and use .defer
 - Issue occured where when I try to input something in the first text area and it doesnt output in the second text area. Will fix it another day.
 
+## DAY 2
+- Fixed the error from the previous day but new error occured. Regarding, the second text area displaying the input of the first text area so fast and disappears or resetting.
+- Fixed the error of text displaying quickly before disappearing. It was because of the page refreshing itself after pressing the submit button. Fix :- added event.preventDefault();
