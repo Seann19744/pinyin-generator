@@ -1,4 +1,4 @@
- document.getElementById('submit').addEventListener('click', function() {
+ document.getElementById('submit').addEventListener('click', (event) => {
 
      // Get chinese chracters from 1st text area
     const inputText = document.getElementById('inputText');
