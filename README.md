@@ -15,3 +15,9 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 - Fixed the error from the previous day but new error occured. Regarding, the second text area displaying the input of the first text area so fast and disappears or resetting.
 - Fixed the error of text displaying quickly before disappearing. It was because of the page refreshing itself after pressing the submit button. Fix :- added event.preventDefault();
 - Changed and learned function() to () => also named arrow functions which is the modern way of JS
+
+## DAY 3
+- Learned how to connect external libraries from the web using CDN with html script tag
+- Learned to use window syntax in JS
+- Learned to debug a little using console.log();
+- Added pinyin library, conversion of chinese chracters from input to pinyin in output
