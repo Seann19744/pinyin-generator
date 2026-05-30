@@ -21,3 +21,6 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 - Learned to use window syntax in JS
 - Learned to debug a little using console.log();
 - Added pinyin library, conversion of chinese chracters from input to pinyin in output
+
+## DAY 4
+- Making code more readable by improving variable naming
