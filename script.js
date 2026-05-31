@@ -3,22 +3,40 @@
 
 console.log(typeof window.pinyinPro);
 
-// functions available in external library
+// Functions available in external library
 console.log(Object.keys(window.pinyinPro));
 
-const inputText = document.getElementById('inputText');
-const outputText = document.getElementById('outputText');
+// Getting input and output and storing them in variables
+const inputTextarea = document.getElementById('inputTextarea');
+const outputTextarea = document.getElementById('outputTextarea');
 
-document.getElementById('submit').addEventListener('click', (event) => {
-    // Prevent page from refreshing after clicking submit so that output will be visible the whole time and not quickly disappearing
-    event.preventDefault();
+// Copy to clipboard button
+ document.getElementById('copy').addEventListener('click', (event) => {
+     // Select everything in output text area
+     outputTextarea.select();
+            
+    // Copy output to clipboard
+    navigator.clipboard.writeText(outputTextarea.value);
+});
 
+
+// Real time conversion of input to output
+inputTextarea.addEventListener('input', (event) => {
     // Get chinese chracters from 1st text area
-    const chineseText = inputText.value;
+    const chineseText = inputTextarea.value;
+
+    // Trim string to remove white spaces
+    const trimmedText = chineseText.trim();
+    // Guard clause for empty input
+    if(!trimmedText) {
+        outputTextarea.value="";
+        console.log("Guard clause activated for empty input.");
+        return;
+    }
 
     // Conversion of chinese chracters to pinyin
-    const pinyinResult = window.pinyinPro.pinyin(chineseText);
+    const pinyinResult = window.pinyinPro.pinyin(trimmedText);
 
     // Put pinyin into output text area
-    outputText.value = pinyinResult;
+    outputTextarea.value = pinyinResult;
 });

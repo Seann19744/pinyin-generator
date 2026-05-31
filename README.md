@@ -24,3 +24,9 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 
 ## DAY 4
 - Making code more readable by improving variable naming
+
+## DAY 5
+- Learned and added guard clause for empty string
+- Created a copy button to copy output text area to clipboard
+- Changed submit button to clear button to remove input text area
+- Added a auto conversion to input so whatever typed in input text area will immediately show in output text area
