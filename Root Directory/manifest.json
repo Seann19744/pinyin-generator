@@ -1,0 +1,9 @@
+{
+    "name": "Pinyin Generator",
+    "description": "Converts mandarin chracters to pinyin.",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+        "default_popup": "Popup/index.html"
+    }
+}

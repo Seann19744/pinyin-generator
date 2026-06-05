@@ -30,3 +30,8 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 - Created a copy button to copy output text area to clipboard
 - Changed submit button to clear button to remove input text area
 - Added a auto conversion to input so whatever typed in input text area will immediately show in output text area
+
+## DAY 6
+- Changed my website into chrome extension after many trials and error while slowly understand how chrome extension works
+- Sorted out path files in order for chrome extension to work
+- CDN has an issue because chrome extension does not allow outside scripts only local ones
