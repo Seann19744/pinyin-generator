@@ -35,3 +35,6 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 - Changed my website into chrome extension after many trials and error while slowly understand how chrome extension works
 - Sorted out path files in order for chrome extension to work
 - CDN has an issue because chrome extension does not allow outside scripts only local ones
+
+## DAY 7
+- CDN javascript has been changed to downloaded locally in order for it to work as a chrome extension
