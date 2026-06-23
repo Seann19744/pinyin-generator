@@ -38,3 +38,8 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 
 ## DAY 7
 - CDN javascript has been changed to downloaded locally in order for it to work as a chrome extension
+
+## DAY 8
+- Took a long break because of a hackathon I joined
+- Now trying to add a hover feature which connects external webpage from my current chrome extension
+- Added activeTab which may allow access to the current tab depending on the website
