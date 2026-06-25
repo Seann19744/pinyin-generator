@@ -43,3 +43,7 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 - Took a long break because of a hackathon I joined
 - Now trying to add a hover feature which connects external webpage from my current chrome extension
 - Added activeTab which may allow access to the current tab depending on the website
+
+## DAY 9
+- Learned about how to inject my own javascript into other websites from the manifest file
+- Learned about content script and test if my own content script can be loaded into other websites and it worked
