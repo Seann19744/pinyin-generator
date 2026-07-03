@@ -47,3 +47,12 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 ## DAY 9
 - Learned about how to inject my own javascript into other websites from the manifest file
 - Learned about content script and test if my own content script can be loaded into other websites and it worked
+
+## DAY 10
+- content.js file is now working
+- added hover function and testing it to make sure it runs
+- Next gonna make sure the hover function can identify whats the chracters in it
+
+## DAY 11
+- added a constant where it enables hover to read text, after getting text it prints in console
+- forgotten about guard clauses but used it again

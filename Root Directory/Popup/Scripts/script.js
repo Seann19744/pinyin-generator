@@ -40,11 +40,3 @@ inputTextarea.addEventListener('input', (event) => {
     // Put pinyin into output text area
     outputTextarea.value = pinyinResult;
 });
-
-// Extension can read mouse hover element
-// Not working as its only on my extension popup
-// Will take a break now but will soon fix this to get it to work on a webpage
-document.addEventListener('mouseover', (event) => {
-    console.log("Hovered");
-    console.log(document);
-})
