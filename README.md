@@ -56,3 +56,10 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 ## DAY 11
 - added a constant where it enables hover to read text, after getting text it prints in console
 - forgotten about guard clauses but used it again
+
+## DAY 12
+- Made the extension inject the pinyin-pro library into an external website using manifest.json file
+- Added conversion of text to pinyin in console, so now extension can read text and translate them from chinese chracters to pinyin in console
+- Learned the difference between trim and trim(), trim is a function and trim() is where the actual trimming happens
+- Learned how to add to different javascript files correctly in manifest.json
+- event.target.innertext?.trim() means get the hovered element inner text checks if exist if so then call trim() and get the cleanly trimmed string

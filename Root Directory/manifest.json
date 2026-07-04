@@ -11,7 +11,10 @@
     "content_scripts": [
         {
             "matches" : ["<all_urls>"],
-            "js" : ["./Content/content.js"]
+            "js" : [
+                "./Popup/Libraries/pinyin-pro.js",
+                "./Content/content.js"
+            ]
         }
     ]
 }

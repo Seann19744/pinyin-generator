@@ -1,19 +1,15 @@
 console.log("Content script loaded");
+console.log(typeof window.pinyinPro);
 
 // Extension can read mouse hover element
 document.addEventListener('mouseover', (event) => {
-    
-    // const element = event.target;
-
-    // console.log("Tag:", element.tagName);
-    // console.log("Class:", element.className);
-    // console.log("ID:", element.id);
-    // console.log("Text:", element.innerText);
-
     // Get only the visible text on screen and trim it
-    const text = event.target.innerText?.trim
+    const text = event.target.innerText?.trim();
 
+    // Guard clause if text is empty
     if (!text) return;
-    console.log(text);
+
+    const pinyinResult = window.pinyinPro.pinyin(text);
+    console.log(pinyinResult);
 
 })
