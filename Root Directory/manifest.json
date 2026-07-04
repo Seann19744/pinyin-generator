@@ -14,7 +14,8 @@
             "js" : [
                 "./Popup/Libraries/pinyin-pro.js",
                 "./Content/content.js"
-            ]
+            ],
+            "css" : ["./Content/content.css"]
         }
     ]
 }

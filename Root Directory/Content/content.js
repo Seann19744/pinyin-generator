@@ -9,7 +9,22 @@ document.addEventListener('mouseover', (event) => {
     // Guard clause if text is empty
     if (!text) return;
 
+    // Use pinyin-pro library to convert text to pinyin
     const pinyinResult = window.pinyinPro.pinyin(text);
-    console.log(pinyinResult);
+
+    // Create a tooltip div to display the pinyin result
+    const pinyinDiv = document.createElement('div');
+    pinyinDiv.classList.add("tooltip");
+    
+    // Create a span to hold the pinyin result
+    const pinyinSpan = document.createElement('span');
+    pinyinSpan.classList.add("tooltiptext");
+    pinyinSpan.innerText = pinyinResult;
+    console.log(pinyinSpan.innerText);
+
+    // Append the span to the div and then append the div to the body
+    pinyinDiv.appendChild(pinyinSpan);
+    document.body.appendChild(pinyinDiv);
+
 
 })
