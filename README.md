@@ -63,3 +63,5 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 - Learned the difference between trim and trim(), trim is a function and trim() is where the actual trimming happens
 - Learned how to add to different javascript files correctly in manifest.json
 - event.target.innertext?.trim() means get the hovered element inner text checks if exist if so then call trim() and get the cleanly trimmed string
+- Added a tooltip for everytime user hovers it creates a new tooltip
+- New issue to fix: Everytime create tooltip over each element, will need to make it so it runs once and after it changes elements it stay hidden or deleted and create a new tooltip.
