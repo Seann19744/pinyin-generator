@@ -13,10 +13,24 @@ pinyinSpan.classList.add("tooltiptext");
 pinyinDiv.appendChild(pinyinSpan);
 document.body.appendChild(pinyinDiv);
 
+const tooltip = document.querySelector('.tooltip');
+
 // Extension can read mouse hover element
 document.addEventListener('mouseover', (event) => {
     // Get only the visible text on screen and trim it
     const text = event.target.innerText?.trim();
+
+    // Use pinyin-pro library to convert text to pinyin
+    const pinyinResult = window.pinyinPro.pinyin(text);
+    pinyinSpan.innerText = pinyinResult;
+
+    // Guard clause if text is empty
+    if (!text) return;
+
+    // Ignore if text is too long for tooltip display
+    if (text.length > 100) {
+        return;
+    }
 
     // Prevent tooltip from showing when hovering over the tooltip itself
     if (event.target.closest('.tooltip')) {
@@ -24,14 +38,21 @@ document.addEventListener('mouseover', (event) => {
         return; 
     }
 
-    // Guard clause if text is empty
-    if (!text) return;
-
-    // Use pinyin-pro library to convert text to pinyin
-    const pinyinResult = window.pinyinPro.pinyin(text);
-    pinyinSpan.innerText = pinyinResult;
-    console.log(pinyinSpan.innerText);
-    console.log("target tag:", event.target.tagName);
-    console.log("target text:", text);
-    console.log("text length:", text.length);
+    // Display the tooltip div when hovering over any element
+    tooltip.style.display = 'block';
 })
+
+// Hide the tooltip div when the mouse leaves any element
+document.addEventListener('mouseout', (event) => {
+    // Hide the tooltip div when the mouse leaves any element
+    tooltip.style.display = 'none';
+});
+
+document.addEventListener('mousemove', (e) => {
+  // Add a small offset so the tooltip doesn't sit directly under the cursor
+  const offset = 15; 
+  
+  tooltip.style.left = (e.clientX + offset) + 'px';
+  tooltip.style.top = (e.clientY + offset) + 'px';
+  console.log(e.clientX, e.clientY);
+});

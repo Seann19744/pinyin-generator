@@ -73,3 +73,12 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 
 ## DAY 14
 - Fixed tooltip duplicating itself by adding a guard clause that blocks the tooltip from reading itself again
+
+## DAY 15
+- Changed the tooltip to follow mouse instead, then limit the text
+- Made the tooltip disappear whenever it moved in out of an element
+
+## DAY 16
+- Found some bugs about the tooltip not displaying
+- Realised javascript was attached to the wrong element so made the tooltip not appear
+- Tooltip is working fine now but everytime i hover it constantly shows, so thinking of an idea today to change the way it works
