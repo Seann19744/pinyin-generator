@@ -82,3 +82,9 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 - Found some bugs about the tooltip not displaying
 - Realised javascript was attached to the wrong element so made the tooltip not appear
 - Tooltip is working fine now but everytime i hover it constantly shows, so thinking of an idea today to change the way it works
+
+## DAY 17
+- Added a function to check if string has chinese words
+- Added a guard clause to only allow chinese words to be shown in tooltip
+- Learnt about unicode properties escapes, which means finding the property of the letter instead of the letter via computer language
+
