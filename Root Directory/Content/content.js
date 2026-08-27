@@ -19,45 +19,44 @@ document.body.appendChild(pinyinDiv);
 
 const tooltip = document.querySelector('.tooltip');
 
-// Extension can read mouse hover element
-document.addEventListener('mouseover', (event) => {
-    // Get only the visible text on screen and trim it
-    const text = event.target.innerText?.trim();
+// Extension can read selected text on the page via holding left mouse button and dragging over the text
+document.addEventListener('selectionchange', (event) => {
+    // Get the highlighted text and trim it
+    const selectiontext = window.getSelection().toString().trim();
 
     // Guard clause if text has chinese words
-    if (!hasChinese(text)) {
+    if (!hasChinese(selectiontext)) {
         return;
     }
 
     // Use pinyin-pro library to convert text to pinyin
-    const pinyinResult = window.pinyinPro.pinyin(text);
+    const pinyinResult = window.pinyinPro.pinyin(selectiontext);
     pinyinSpan.innerText = pinyinResult;
 
     // Guard clause if text is empty
-    if (!text) return;
+    if (!selectiontext) return;
 
     // Ignore if text is too long for tooltip display
-    if (text.length > 100) {
+    if (selectiontext.length > 30) {
         return;
     }
 
-    // Prevent tooltip from showing when hovering over the tooltip itself
-    if (event.target.closest('.tooltip')) {
-        console.log("Hovered over tooltip, ignoring.");
-        return; 
-    }
+    // // Prevent tooltip from showing when hovering over the tooltip itself
+    // if (event.target.closest('.tooltip')) {
+    //     console.log("Hovered over tooltip, ignoring.");
+    //     return; 
+    // }
 
     // Display the tooltip div when hovering over any element
     tooltip.style.display = 'block';
 })
 
-// Hide the tooltip div when the mouse leaves any element
-document.addEventListener('mouseout', (event) => {
-    // Hide the tooltip div when the mouse leaves any element
+// Hide the tooltip div when the mouse unclicks after holding the mouse or clicking the mouse
+document.addEventListener('click', (event) => {
     tooltip.style.display = 'none';
 });
 
-// Display tooltip near the mouse cursor when hovering over any element
+// Display tooltip near the mouse cursor when highlighting the text of any element
 document.addEventListener('mousemove', (e) => {
   // Add a small offset so the tooltip doesn't sit directly under the cursor
   const offset = 15; 

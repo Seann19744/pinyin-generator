@@ -88,3 +88,6 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 - Added a guard clause to only allow chinese words to be shown in tooltip
 - Learnt about unicode properties escapes, which means finding the property of the letter instead of the letter via computer language
 
+## DAY 18
+- Changed the mouseover function to selection, which means changing translating every word when the mouse go over the text to instead highlighting it with hold left mouse button
+- Had to change a majority of the things as some logic dont work when highlighting the words
