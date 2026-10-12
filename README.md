@@ -91,3 +91,7 @@ Personal Project on creating a chrome extension to display pinyin to Chinese cha
 ## DAY 18
 - Changed the mouseover function to selection, which means changing translating every word when the mouse go over the text to instead highlighting it with hold left mouse button
 - Had to change a majority of the things as some logic dont work when highlighting the words
+
+## DAY 19
+- Removed tooltip from showing itself line because highlighting the words for translation cant be displayed
+- Tested different websites and found that click addeventlistener doesnt work on certain websites. Issue might be iframes but am not sure so currently reading documentations on official chrome extension website about browser.scripting

@@ -41,12 +41,6 @@ document.addEventListener('selectionchange', (event) => {
         return;
     }
 
-    // // Prevent tooltip from showing when hovering over the tooltip itself
-    // if (event.target.closest('.tooltip')) {
-    //     console.log("Hovered over tooltip, ignoring.");
-    //     return; 
-    // }
-
     // Display the tooltip div when hovering over any element
     tooltip.style.display = 'block';
 })
@@ -54,6 +48,8 @@ document.addEventListener('selectionchange', (event) => {
 // Hide the tooltip div when the mouse unclicks after holding the mouse or clicking the mouse
 document.addEventListener('click', (event) => {
     tooltip.style.display = 'none';
+    console.log("Mouse click detected, hiding tooltip");
+    console.log("clicked:", event.target);
 });
 
 // Display tooltip near the mouse cursor when highlighting the text of any element
